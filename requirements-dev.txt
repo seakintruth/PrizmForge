@@ -11,7 +11,7 @@ pytest-mock>=3.16.0
 
 # Optional: parallel / timeout plugins (not required)
 pytest-timeout>=2.4.0
-pytest-xdist>=3.8.0
+pytest-xdist>=3.9.0
 
 # Code quality (recommended)
 # Floors match constrained mirrors (e.g. Advana Nexus); CI may resolve newer.
